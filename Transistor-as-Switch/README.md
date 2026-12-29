@@ -20,14 +20,6 @@ The transistor operates in two states:
 | Jumper Wires | As required |
 | 5V DC Power Supply | 1 |
 
-## Circuit Diagram
-
-![Circuit Diagram](Diagram.webp)
-
-## Breadboard Implementation
-
-![Breadboard Implementation](Circuit%281%29.webp)
-
 ## Circuit Connections
 
 1. Connect the emitter of the 2N2222A transistor to GND.
